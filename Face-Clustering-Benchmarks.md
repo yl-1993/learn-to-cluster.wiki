@@ -22,4 +22,25 @@
 
 ### MS-1M-Celeb
 
+
+| Method | #cluster | Precision | Recall | F-score |
+| ------ |:--------:|:---------:|:------:|:-------:|
+| Approx Rank Order (knn=80, th=0) | 286098 | 99.77 | 7.2 | 13.42 |
+| MiniBatchKmeans (ncluster=5000, bs=100) | 5000 | 45.48 | 80.98 | 58.25 |
+| KNN DBSCAN (knn=80, th=0.7, eps=0.7, min=40) | 290847 | 62.38 | 50.66 | 55.92 |
+| FastHAC (dist=0.72, single) | 122754 | 92.07 | 57.28 | 70.63 |
+| CDP (th=0.7)      |  | 80.19 | 70.47 | 75.02 |
+| GCN-D (0.7, 0.75) |  | 95.41 | 67.79 | 79.26 |
+| GCN-D (0.65, 0.7, 0.75) | | 94.64 | 71.53 | 81.48 |
+| GCN-D (0.6, 0.65, 0.7, 0.75) | | 94.60 | 72.52 | 82.10 |
+
 ### YouTube-Faces
+
+| Method | #cluster | Precision | Recall | F-score |
+| ------ |:--------:|:---------:|:------:|:-------:|
+| Approx Rank Order (knn=80, th=0) | 17677 | 99.95 | 45.2 | 62.25 |
+| MiniBatchKmeans (ncluster=1500, bs=100) | 1500 | 76.87 | 51.86 | 61.93 |
+| MiniBatchKmeans (ncluster=1500, bs=16) | 1500 | 81.97 | 97.67 | 67.71 |
+| KNN DBSCAN (knn=80, th=0.7, eps=0.7, min=40) | 36400 | 98.99 | 79.46 | 88.16 |
+| KNN DBSCAN (knn=80, th=0.7, eps=0.7, min=1) | 2841 | 98.06 | 84.82 | 90.96 |
+| FastHAC (dist=0.7, single) | 36.21 | 99.64 | 87.31 | 93.07 |
